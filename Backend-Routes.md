@@ -5,7 +5,7 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users/:current_user_id` current user show page- shows email, username and logout button
+* `GET /api/users/:current_user_id` current user show page- shows email and username
 * `GET /api/servers/:server_id/users` returns all users that are joined to a specific server (server member sidebar)
 * `GET /api/direct_messages/:dm_id/users` returns the 2 users in a direct message. 
 * `POST /api/users` new user signup- returns new users information
@@ -33,15 +33,12 @@ Need to filter list of current_user's servers to show each server only once. Sin
 
 ### `channels`
 * `GET /api/servers/:server_id/channels` returns list of all channels 
-* `GET /api/servers/:server_id/channels/:channel_id` returns single channels 
-* `GET /api/users/:user_id/channels` gets list of all channels current_user is a member of
 * `POST /api/servers/:server_id/channels`create a new channel
 * `PATCH /api/servers/:server_id/channels/:channel_id` edit a channel (update title)
 * `DELETE /api/servers/:server_id/channels/:channel_id` delete a channel
 
 ### `direct_messages`
 * `GET /api/users/:user_id/direct_messages` returns all direct_messages instance current_user belongs to (DM sidebar)
-* `GET /api/users/:user_id/direct_messages/:dm_id` returns single direct_message 
 * `POST /api/direct_messages` create a new direct_message
 
 ### `messages`
