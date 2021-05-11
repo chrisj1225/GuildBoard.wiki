@@ -34,27 +34,27 @@ Need to filter list of current_user's servers to show each server only once. Sin
 ### `channels`
 * `GET /api/servers/:server_id/channels` returns list of all channels 
 * `POST /api/servers/:server_id/channels`create a new channel
-* `PATCH /api/servers/:server_id/channels/:channel_id` edit a channel (update title)
-* `DELETE /api/servers/:server_id/channels/:channel_id` delete a channel
+* `PATCH /api/channels/:channel_id` edit a channel (update title)
+* `DELETE /api/channels/:channel_id` delete a channel
 
 ### `direct_messages`
 * `GET /api/users/:user_id/direct_messages` returns all direct_messages instance current_user belongs to (DM sidebar)
 * `POST /api/direct_messages` create a new direct_message
 
 ### `messages`
-* `GET /api/servers/:server_id/channels/:channel_id/messages` returns all messages in a channel
+* `GET /api/channels/:channel_id/messages` returns all messages in a channel
 * `GET /api/direct_messages/:dm_id/messages` returns all messages in a direct_message
-* `POST /api/servers/:server_id/channels/:channel_id/messages` post a new message in a channel
+* `POST /api/channels/:channel_id/messages` post a new message in a channel
 * `POST /api/direct_messages/:dm_id/messages` post a new message in a direct_message
-* `PATCH /api/servers/:server_id/channels/:channel_id/messages/:message_id` edit a message in a channel
+* `PATCH /api/channels/:channel_id/messages/:message_id` edit a message in a channel
 * `PATCH /api/direct_messages/:dm_id/messages/:message_id` edit a message in a direct_message
-* `DELETE /api/servers/:server_id/channels/:channel_id/messages/:message_id` delete a message in a channel
+* `DELETE /api/channels/:channel_id/messages/:message_id` delete a message in a channel
 * `DELETE /api/direct_messages/:dm_id/messages/:message_id` delete a message in a direct_message
 
 ### `memberships`
-* `POST /api/servers/:server_id/channels/:channel_id/memberships` adds current user as a member of the current channel
+* `POST /api/channels/:channel_id/memberships` adds current user as a member of the current channel
 * `POST /api/direct_messages/:dm_id/memberships` adds current user to direct_message
-* `DELETE /api/servers/:server_id/channels/:channel_id/memberships/:membership_id` removes current user from current channel
+* `DELETE /api/channels/:channel_id/memberships/:membership_id` removes current user from current channel
 
 Note:
 
