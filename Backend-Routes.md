@@ -11,10 +11,6 @@
 * `POST /api/users` new user signup- returns new users information
 * `PATCH /api/users/:user_id` edit current user information (update email, username)
 
-Notes:
-
-Need to filter list of server's users to show each user only once. Since memberships join users and channels, the association may retrieve duplicate instances of users. 
-
 ### `sessions`
 * `POST /api/session` user login
 * `DELETE /api/session` user logout
@@ -26,10 +22,6 @@ Need to filter list of server's users to show each user only once. Since members
 * `POST /api/servers` create a new server
 * `PATCH /api/servers/:server_id` edit a server (update title, description)
 * `DELETE /api/servers/:server_id` delete a server (current_user id must match owner_id)
-
-Notes:
-
-Need to filter list of current_user's servers to show each server only once. Since memberships join users and channels, the association may retrieve duplicate instances of servers. 
 
 ### `channels`
 * `GET /api/servers/:server_id/channels` returns list of all channels 
