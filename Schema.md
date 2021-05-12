@@ -98,16 +98,16 @@ end
 | joinable_type | string    | not null              |
 | created_at    | datetime  | not null              |
 | updated_at    | datetime  | not null              |
-- Memberships is a joins table that sets up many-to-many relationships between users & channels/direct messages (`joinable_id & joinable_type`).
+- Memberships is a joins table that sets up many-to-many relationships between users & servers/direct messages (`joinable_id & joinable_type`).
 - index on `user_id`
 - index on `joinable_id`
 - index on `[user_id, joinable_id, joinable_type], unique: true`
-  * a user cannot join a channel or direct_message more than once.
+  * a user cannot join a server or direct_message more than once.
 - membership `belongs_to` user (user_id)
 - user `has_many` memberships
 - direct_message `has_many` members (2 max.)
-- channel `has_many` members
-- These associations will be done using a polymorphic association. A channel instance can access its members via `@channel.memberships` and a direct_message instance can access its members via `@direct_message.memberships`.
+- server `has_many` members
+- These associations will be done using a polymorphic association. A server instance can access its members via `@server.memberships` and a direct_message instance can access its members via `@direct_message.memberships`.
 
 ***
 
