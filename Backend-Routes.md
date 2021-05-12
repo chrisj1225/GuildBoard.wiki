@@ -52,9 +52,9 @@ Need to filter list of current_user's servers to show each server only once. Sin
 * `DELETE /api/direct_messages/:dm_id/messages/:message_id` delete a message in a direct_message
 
 ### `memberships`
-* `POST /api/channels/:channel_id/memberships` adds current user as a member of the current channel
+* `POST /api/servers/:server_id/memberships` adds current user as a member of the current server
 * `POST /api/direct_messages/:dm_id/memberships` adds current user to direct_message
-* `DELETE /api/channels/:channel_id/memberships/:membership_id` removes current user from current channel
+* `DELETE /api/servers/:server_id/memberships/:membership_id` removes current user from current channel
 
 Note:
 
