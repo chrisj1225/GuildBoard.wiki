@@ -34,7 +34,7 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| title       | string    | not null, indexed, unique      |
+| title       | string    | not null, indexed     |
 | is_private  | boolean   | not null                       |
 | server_id   | integer   | not null, indexed, foreign key |
 | owner_id    | integer   | not null, indexed, foreign key |
