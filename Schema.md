@@ -69,7 +69,7 @@ class Message < ApplicationRecord
 end
 ```
 ```
-class User < ApplicationRecord
+class DirectMessage < ApplicationRecord
   has_many :direct_messages, as: messageable
 end
 ```
