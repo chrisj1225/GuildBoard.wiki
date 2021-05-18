@@ -36,12 +36,9 @@
 ### `messages`
 * `GET /api/channels/:channel_id/messages` returns all messages in a channel
 * `GET /api/direct_messages/:dm_id/messages` returns all messages in a direct_message
-* `POST /api/channels/:channel_id/messages` post a new message in a channel
-* `POST /api/direct_messages/:dm_id/messages` post a new message in a direct_message
-* `PATCH /api/channels/:channel_id/messages/:message_id` edit a message in a channel
-* `PATCH /api/direct_messages/:dm_id/messages/:message_id` edit a message in a direct_message
-* `DELETE /api/channels/:channel_id/messages/:message_id` delete a message in a channel
-* `DELETE /api/direct_messages/:dm_id/messages/:message_id` delete a message in a direct_message
+* `POST /api/messages` post a new message
+* `PATCH /api/messages/:message_id` edit a message
+* `DELETE /api/messages/:message_id` delete a message
 
 ### `memberships`
 * `POST /api/servers/:server_id/memberships` adds current user as a member of the current server
